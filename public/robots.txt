@@ -8,4 +8,4 @@ Crawl-delay: 1
 User-agent: AhrefsBot
 Disallow: /
 
-Sitemap: https://amanchaconsulting.com/sitemap.xml
+Sitemap: https://amancha-consulting.netlify.app/sitemap.xml

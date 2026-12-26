@@ -1,6 +1,6 @@
 /**
- * Public launch settings. Replace the remaining placeholder before publishing
- * the consulting site; keeping them here prevents CTAs from drifting apart.
+ * Public launch settings. Booking remains optional until a scheduling link is ready;
+ * keeping it here prevents CTAs from drifting apart.
  */
 export const siteConfig = {
   bookingUrl: '',
