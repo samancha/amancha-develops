@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { bookingUrl } from '../../../shared/config/site.config';
+import { RouterModule } from '@angular/router';
 
 interface AuditStep {
   title: string;
@@ -13,12 +13,11 @@ interface AuditStep {
 @Component({
   selector: 'app-services',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './services.component.html',
   styleUrls: ['./services.component.css']
 })
 export class ServicesComponent {
-  readonly bookingUrl = bookingUrl;
   readonly auditSteps: AuditStep[] = [
     {
       title: 'I watch how the work really happens',

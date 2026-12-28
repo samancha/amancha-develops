@@ -21,8 +21,7 @@ interface Workshop {
   selector: 'app-mentorship',
   standalone: true,
   imports: [CommonModule, RouterModule],
-  templateUrl: './mentorship.component.html',
-  styleUrls: ['./mentorship.component.css']
+  templateUrl: './mentorship.component.html'
 })
 export class MentorshipComponent {
   programs: MentorshipProgram[] = [

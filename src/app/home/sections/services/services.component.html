@@ -40,8 +40,7 @@
         <p><strong>Support and changes</strong></p>
         <p class="mt-2">New requirements, feature enhancements, and ongoing operation are separate paid engagements.</p>
       </div>
-      <a *ngIf="bookingUrl; else bookingUnavailable" [href]="bookingUrl" class="inline-block mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Book a free 45-minute consultation</a>
-      <ng-template #bookingUnavailable><a href="#contact" class="inline-block mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Ask about a free 45-minute consultation</a></ng-template>
+      <a routerLink="/" fragment="contact" class="inline-block mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Ask about a free 45-minute consultation</a>
     </div>
   </div>
 </section>

@@ -9,6 +9,7 @@ export const routes: Routes = [
     { path: 'home', component: HomeComponent },
     { path: 'software', component: SoftwarePgComponent },
     { path: 'mentorship', loadComponent: () => import('./mentorship/mentorship-page.component').then((module) => module.MentorshipPageComponent) },
+    { path: 'time-audit', loadComponent: () => import('./time-audit/time-audit-page.component').then((module) => module.TimeAuditPageComponent) },
     { path: 'privacy', loadComponent: () => import('./privacy/privacy.component').then((module) => module.PrivacyComponent) },
     { path: '**', component: PageNotFoundComponent }, 
     // { path: ‘dashboard’, component: DashboardComponent },
