@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 
 interface MentorshipProgram {
   id: string;
@@ -19,9 +20,8 @@ interface Workshop {
 @Component({
   selector: 'app-mentorship',
   standalone: true,
-  imports: [CommonModule],
-  templateUrl: './mentorship.component.html',
-  styleUrls: ['./mentorship.component.css']
+  imports: [CommonModule, RouterModule],
+  templateUrl: './mentorship.component.html'
 })
 export class MentorshipComponent {
   programs: MentorshipProgram[] = [
